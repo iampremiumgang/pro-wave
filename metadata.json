@@ -1,0 +1,7 @@
+{
+  "name": "ProWave AI Audio Editor",
+  "description": "A professional-grade multi-track web audio editor featuring 50+ DSP effects, 1000+ sound library, and AI-powered mastering.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
